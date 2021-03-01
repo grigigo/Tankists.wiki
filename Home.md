@@ -16,7 +16,7 @@
 
 ***
 
-![](https://drive.google.com/drive/folders/0B1lFIH3nG44hflVoUFZtamJieTMwVmFXTnZpU2xSRmRaZEJuakdTZTRaWXV6ZDljT21XTG8)
+![воу](https://drive.google.com/file/d/1TlsyiTxuZ2ADJ27N2TCiFU3cMOvSLLEv/view?usp=sharing)
 
 ***
 
