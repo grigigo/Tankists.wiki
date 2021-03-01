@@ -16,7 +16,7 @@
 
 ***
 
-![воу](https://drive.google.com/file/d/1TlsyiTxuZ2ADJ27N2TCiFU3cMOvSLLEv/view?usp=sharing)
+![воу](https://app.diagrams.net/#LUntitled%20Diagram.png)
 
 ***
 
