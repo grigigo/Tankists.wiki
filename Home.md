@@ -16,7 +16,7 @@
 
 ***
 
-![воу](https://app.diagrams.net/#LUntitled%20Diagram.png)
+![воу](https://sun9-42.userapi.com/impf/_Y1EGEr-5s0nFsWQ-o0awVIuu2sudiHU5Sxogw/amShowe7RxQ.jpg?size=742x803&quality=96&sign=f4e0941fc013a0a6701a513e8badce91&type=album)
 
 ***
 
