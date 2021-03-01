@@ -16,7 +16,7 @@
 
 ***
 
-![воу](https://sun9-42.userapi.com/impf/_Y1EGEr-5s0nFsWQ-o0awVIuu2sudiHU5Sxogw/amShowe7RxQ.jpg?size=742x803&quality=96&sign=f4e0941fc013a0a6701a513e8badce91&type=album)
+![воу](https://psv4.userapi.com/c536132/u270143576/docs/d28/4eb6402fe918/Untitled_Diagram_1.png?extra=guBYhn-h5p9avJXVzrqPHhauvAWo-N8Vmt1s-Nq4SYEXN7iT2RtmdH5DGBH74ytJjkjCQy_eYsLMQB19Xx9H8Tci12vaENQe9dqZ55kwKFg_AW_gyjTfBHbdXlX-r7KZAcDUGvRyteD4wyyRZmv3AdwoFA)
 
 ***
 
