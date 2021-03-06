@@ -1,1 +1,1 @@
-![](https://i.imgur.com/0XGJrF7.jpg)На сегодня:                                    
+![](https://i.imgur.com/S9Y79BS.jpg)На сегодня:                                    
