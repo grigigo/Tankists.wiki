@@ -30,5 +30,5 @@
 
 ***
 ## Case-даиграмма
-![](https://i.imgur.com/gQd6ZZS.png)
+![](https://i.imgur.com/e2I9Z4A.png)
 ***
