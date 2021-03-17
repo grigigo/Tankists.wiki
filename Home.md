@@ -32,4 +32,4 @@
 
 ***
 ## Case-даиграмма
-<details><p align="center"><img src = "https://i.imgur.com/e2I9Z4A.png"></p><details>
+<details text="Case-диаграмма"><p align="center"><img src = "https://i.imgur.com/e2I9Z4A.png"></p><details>
