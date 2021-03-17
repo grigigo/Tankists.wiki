@@ -1,4 +1,4 @@
-<p align="center"><img src = "https://i.imgur.com/TTed0k7.png" width = "480" height = "480"></p>
+<p align="center"><img src = "https://i.imgur.com/Wii5oNG.png" width = "480" height = "480"></p>
 # Название проекта:  
 
 ***
