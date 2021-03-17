@@ -1,4 +1,4 @@
-![](https://i.imgur.com/TTed0k7.png)
+<a href = "https://i.imgur.com/TTed0k7.png"><img src = "https://i.imgur.com/TTed0k7.png" width = "743" height = "723" border = "0"></a>
 # Название проекта:  
 
 ***
