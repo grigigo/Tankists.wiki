@@ -1,10 +1,8 @@
-<a align="center" href = "https://i.imgur.com/TTed0k7.png"><img src = "https://i.imgur.com/TTed0k7.png" width = "743" height = "723" border = "0"></a>
+<a href = "https://i.imgur.com/TTed0k7.png"><img align="center" src = "https://i.imgur.com/TTed0k7.png" width = "743" height = "723" border = "0"></a>
 # Название проекта:  
 
 ***
-***
-
-                                      
+                                  
 ### Участники: 
            
 * [Щипунов Тимофей](https://github.com/grigigo/Tankists/wiki/%D0%A9%D0%B8%D0%BF%D1%83%D0%BD%D0%BE%D0%B2)  -  **_Руководитель + backend-разработчик_**
