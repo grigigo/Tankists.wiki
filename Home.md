@@ -1,4 +1,4 @@
-      ![](https://i.imgur.com/TTed0k7.png)
+      ! [](https://i.imgur.com/TTed0k7.png)
 # Название проекта:  
 
 ***
