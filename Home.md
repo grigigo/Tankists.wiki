@@ -33,14 +33,4 @@
 ***
 ## Case-даиграмма
 <p align="center"><img src = "https://i.imgur.com/e2I9Z4A.png"></p>
-***
-
-
-***
-
-***
-
-
-***
-
-***
+> 
