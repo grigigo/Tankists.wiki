@@ -1,4 +1,4 @@
-<p align="center"><img src = "https://i.imgur.com/Wii5oNG.png" width = "360" ></p>
+<details><p align="center"><img src = "https://i.imgur.com/Wii5oNG.png" width = "360" ></p></details>
 
 # Название проекта:  
 
